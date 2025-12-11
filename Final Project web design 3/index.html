@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Football Agency Sierra Leone</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+<nav class="bg-green-700 text-white sticky top-0 z-50 shadow">
+  <div class="max-w-6xl mx-auto px-6 flex items-center justify-between h-16">
+    <a href="index.html" class="font-bold text-xl">FASL</a>
+    <ul class="hidden md:flex gap-6">
+      <li><a href="index.html" class="hover:underline">Home</a></li>
+      <li><a href="players.html" class="hover:underline">Players</a></li>
+      
+    </ul>
+    <button id="nav-toggle" class="md:hidden focus:outline-none">
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+      </svg>
+    </button>
+  </div>
+  <ul id="mobile-menu" class="hidden md:hidden bg-green-800 px-6 pb-4 space-y-2">
+    <li><a href="index.html" class="block hover:underline">Home</a></li>
+    <li><a href="players.html" class="block hover:underline">Players</a></li>
+    
+  </ul>
+</nav>
+
+<header class="bg-green-600 text-white">
+  <div class="max-w-6xl mx-auto px-6 py-24 text-center">
+    <h1 class="text-4xl md:text-5xl font-extrabold mb-3">Football Agency Sierra Leone</h1>
+    <p class="text-lg md:text-xl">Spotlighting & showcasing local talent to the world</p>
+  </div>
+</header>
+
+<section class="max-w-6xl mx-auto px-6 py-12">
+  <h2 class="text-3xl font-bold text-green-700 mb-4">Welcome</h2>
+  <p class="text-gray-700 max-w-3xl">
+    Football Agency Sierra Leone (FASL) is the country's first  dedicated football agency,
+    committed to discovering, managing and promoting home-grown players on the global stage.
+  </p>
+</section>
+
+<section class="max-w-6xl mx-auto px-6 pb-12 grid md:grid-cols-3 gap-6">
+  <div class="bg-white rounded shadow hover:shadow-lg transition p-6">
+    <img src="latest news image .jpg" class="rounded mb-4">
+    <h3 class="text-xl font-semibold mb-2 text-green-700">Latest News</h3>
+    <p class="text-gray-600 mb-3">Stay updated with transfers, trials and achievements.</p>
+    <a href="#" class="text-green-600 font-medium hover:underline">Read more →</a>
+  </div>
+
+  <div class="bg-white rounded shadow hover:shadow-lg transition p-6">
+    <img src="our players image .jpg   " class="rounded mb-4">
+    <h3 class="text-xl font-semibold mb-2 text-green-700">Our Players</h3>
+    <p class="text-gray-600 mb-3">Check out profiles, positions and stats.</p>
+    <a href="players.html" class="text-green-600 font-medium hover:underline">View squad →</a>
+  </div>
+
+  <div class="bg-white rounded shadow hover:shadow-lg transition p-6">
+    <img src="matches page image .jpg" class="rounded mb-4">
+    <h3 class="text-xl font-semibold mb-2 text-green-700">Matches</h3>
+    <p class="text-gray-600 mb-3">Fixtures, results and upcoming games.</p>
+    <a href="#" class="text-green-600 font-medium hover:underline">See schedule →</a>
+  </div>
+</section>
+
+<footer class="bg-green-800 text-white text-center py-4">
+  © <span id="yr"></span> Football Agency Sierra Leone
+</footer>
+
+<script>
+  document.getElementById('nav-toggle').onclick = () => {
+    document.getElementById('mobile-menu').classList.toggle('hidden');
+  };
+  document.getElementById('yr').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
